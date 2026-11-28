@@ -5,8 +5,19 @@
  */
 #include <stdio.h>
 
-int main(void) {
-    int n=4;
-    int value=1;for(int i=1;i<=n;i++){for(int j=1;j<=i;j++){printf("%d%s",value,j==i?"":" ");value+=2;}putchar('\n');}
+int main(void)
+{
+    int n = 4;
+    int value = 1;
+
+    for (int i = 1; i <= n; i++) {
+        for (int j = 1; j <= i; j++) {
+            printf("%d%s", value, j == i ? "" : " ");
+            value += 2;
+        }
+
+        putchar('\n');
+    }
+
     return 0;
 }
